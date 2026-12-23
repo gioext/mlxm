@@ -1,0 +1,20 @@
+# Project binary & local tool config
+/mlxm
+mise.toml
+
+# Go binaries, test artifacts, and coverage
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.html
+
+# Go workspace files
+go.work
+go.work.sum
+
+# OS
+.DS_Store
